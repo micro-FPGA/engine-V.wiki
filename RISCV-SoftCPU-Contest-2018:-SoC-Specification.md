@@ -8,13 +8,13 @@ Any other SoC designs that are designed to this specification can use the compil
 4. Zephyr/Synchronization
 5. Zephyr/Hello World (does not need interrupts)
 
-RV32I Compliance Test pass/fail result can be indicated by single LED connected to Program Counter bit 11.
+RV32I Compliance Test pass/fail result can be indicated by single LED connected to Program Counter bit 11. Compliance test signatures can be extracted from verilator testbench (they are "wrapped" in RAM)
 
 Specification for the **Contest SoC 2018**
 * RV32I
 * RAM 32K
 * Reset vector at 0x0
-* UART and Machine timer located at address defined in this file 
+* UART and Machine timer located at address defined in this file
 
 https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/arch/riscv32/soc/riscv-privilege/ev/soc.h
 
