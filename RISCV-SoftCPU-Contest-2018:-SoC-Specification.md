@@ -19,3 +19,6 @@ UART is simple write a byte to memory type of peripheral compatible to simulator
 
 https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/drivers/serial/uart_ev.c
 
+It should be possible to pass the contest rules by using the binaries from engine-V only without the need to compile any C code for the RISCV at all.
+
+
