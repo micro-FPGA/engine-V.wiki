@@ -1,9 +1,21 @@
 Engine-V SoC description for the configuration designed to pass the rules for RISCV SoftCPU Contest 2018.
 
-Any other SoC designs that are designed to this specification can use the compiled RISCV binaries without modifications.
+Any other SoC designs that are designed to this specification can use the compiled RISCV binaries compiled for engine-V without modifications. Those binaries will soon be available. They will include
 
-RAM 32K at address 0x0
-UART and Machine timer located at address defined in this file 
+1. RV32I tests (all 55)
+2. Dhrystone
+3. Zephyr/Philosophers
+4. Zephyr/Synchronization 
+
+Specification for the SoC
+* RV32I
+* RAM 32K
+* Reset vector at 0x0
+* UART and Machine timer located at address defined in this file 
+
 https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/arch/riscv32/soc/riscv-privilege/ev/soc.h
 
+UART is simple write a byte to memory type of peripheral compatible to simulator and verilator
+
+https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/drivers/serial/uart_ev.c
 
