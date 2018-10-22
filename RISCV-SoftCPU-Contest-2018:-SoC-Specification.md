@@ -8,6 +8,8 @@ Any other SoC designs that are designed to this specification can use the compil
 4. Zephyr/Synchronization
 5. Zephyr/Hello World (does not need interrupts)
 
+RV32I Compliance Test pass/fail result can be indicated by single LED connected to Program Counter bit 11.
+
 Specification for the **Contest SoC 2018**
 * RV32I
 * RAM 32K
