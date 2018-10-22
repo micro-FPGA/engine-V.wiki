@@ -7,7 +7,7 @@ Any other SoC designs that are designed to this specification can use the compil
 3. Zephyr/Philosophers
 4. Zephyr/Synchronization 
 
-Specification for the SoC
+Specification for the *Contest SoC*
 * RV32I
 * RAM 32K
 * Reset vector at 0x0
