@@ -14,7 +14,7 @@ Specification for the **Contest SoC 2018**
 * RV32I
 * RAM 32K
 * Reset vector at 0x0
-* UART and Machine timer located at address defined in this file
+* UART and Machine timer located at addresses defined in this file
 
 https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/arch/riscv32/soc/riscv-privilege/ev/soc.h
 
