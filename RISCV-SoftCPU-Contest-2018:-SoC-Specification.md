@@ -5,7 +5,8 @@ Any other SoC designs that are designed to this specification can use the compil
 1. RV32I tests (all 55)
 2. Dhrystone
 3. Zephyr/Philosophers
-4. Zephyr/Synchronization 
+4. Zephyr/Synchronization
+5. Zephyr/Hello World (does not need interrupts)
 
 Specification for the **Contest SoC 2018**
 * RV32I
