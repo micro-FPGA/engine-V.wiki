@@ -39,8 +39,8 @@ Emulated instructions
 |-------|--|--|--|--|
 | Initial | 187 | 52 | ? | |
 | PC unit # 1 | 181 | 55 | 6 | PC Unit from 25/10 to 10/3 |
-| PC unit # 2 | 182 | 52 | 6 | PC Unit from 25/10 to 14/5 |
-
+| PC unit # 2a | 182 | 52 | 6 | PC Unit from 25/10 to 14/5 |
+| PC unit # 2b |  |  | 6 | PC Unit from 25/10 to / |
 
 
 
