@@ -1,24 +1,24 @@
 MF8A18: MicroFPGA 8 bit engine rev A year 2018
 
-| Instr | Comment |
+| Instr | Function |
 |-------|--|
-| ADD   |  |
-| ADC   |  |
-| SUB   |  |
+| ADD   | Add |
+| ADC   | Add with carry |
+| SUB   | Subtract |
 | SBC   |  |
 | SBCI  |  |
-| AND   |  |
+| AND   | Logic AND |
 | ANDI  |  |
-| OR    |  |
+| OR    | Logic OR |
 | ORI   |  |
 | XOR   |  |
-| ROR   |  |
-| RRL   |  |
-| JMP   |  |
-| SKP0  |  |
-| SKP1  |  |
-| BEQ   |  |
-| BNE   |  |
+| ROR   | Rotate right with carry |
+| SHR   | Shift right |
+| JMP   | Jump (relative) |
+| SKP0  | Skip if bit 0 |
+| SKP1  | Skip if bit 1 |
+| BEQ   | Branch if carry clear |
+| BNE   | Branch if carry set |
 | BLT   |  |
 | BGE   |  |
 | STORE |  |
@@ -26,7 +26,7 @@ MF8A18: MicroFPGA 8 bit engine rev A year 2018
 | IN    |  |
 | OUT   |  |
 
-Emulated instructrions
+Emulated instructions
 
 | Instr | Emulated as |
 |-------|--|
