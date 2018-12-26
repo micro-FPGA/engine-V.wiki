@@ -41,7 +41,7 @@ Emulated instructions
 | PC unit # 1 | 181 | 55 | 6 | PC Unit from 25/10 to 10/3 |
 | PC unit # 2a | 182 | 52 | 6 | PC Unit from 25/10 to 14/5 |
 | PC unit # 2b | 179 | 52 | 6 | PC Unit from 25/10 to 12/5 |
-
+| PC unit # 2c | 179 | 52 | 6 | PC Unit from 25/10 to 11/4 |
 
 
 ### PC unit optimization step 1
@@ -49,6 +49,6 @@ PC unit should use 10 LUT5, 3 x CARRY4 and 10 FF and fit to 2 Slices, but it did
 
 Note: 6 CARRY 4 are used because one extra CARRY4 is used as route through for the addsub unit, Xilinx optimization does not use transparent latches as route through. This CARRY4 could be optimized away also with manual ALU/addsub.
 
-### PC unit optimization step 2
-Offset selector manually merged into PC unit, now the main PC logic seems to be optimized, there are 3 extra LUT, one is inverting active low reset, the other two are used to generate freeze and carry in logic values. Next step would be to use active high reset, it may also be possible to reduce the carry in LUT away.
+### PC unit optimization step 2 a/b/c
+Offset selector manually merged into PC unit, now the main PC logic seems to be optimized, there are 3 extra LUT, one is inverting active low reset, the other two are used to generate freeze and carry in logic values. Next step would be to use active high reset.
 
