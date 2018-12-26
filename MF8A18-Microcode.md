@@ -3,12 +3,17 @@ MF8A18: MicroFPGA 8 bit engine rev A year 2018
 | Instr | Comment |
 |-------|--|
 | ADD   |  |
+| ADC   |  |
 | SUB   |  |
+| SBC   |  |
+| SBCI  |  |
 | AND   |  |
 | ANDI  |  |
 | OR    |  |
 | ORI   |  |
 | XOR   |  |
+| ROR   |  |
+| RRL   |  |
 | JMP   |  |
 | SKP0  |  |
 | SKP1  |  |
@@ -20,6 +25,13 @@ MF8A18: MicroFPGA 8 bit engine rev A year 2018
 | LOAD  |  |
 | IN    |  |
 | OUT   |  |
+
+Emulated instructrions
+
+| Instr | Emulated as |
+|-------|--|
+| Compare | SUB from temp |
+| ROL | ADD |
 
 ## Optimization Xilinx LUT6
 
