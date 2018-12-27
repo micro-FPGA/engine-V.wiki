@@ -36,13 +36,14 @@ Emulated instructions
 
 ## Optimization Xilinx LUT6
 
-| Optimization step | LUT | Slice | CARRY4 | Comment |
+| Optimization step | LUT | Slice | Comment |
 |-------|--|--|--|--|
 | Initial | 187 | 52 | ? | |
-| PC unit # 1 | 181 | 55 | 6 | PC Unit from 25/10 to 10/3 |
-| PC unit # 2a | 182 | 52 | 6 | PC Unit from 25/10 to 14/5 |
-| PC unit # 2b | 179 | 52 | 6 | PC Unit from 25/10 to 12/5 |
-| PC unit # 2c | 179 | 52 | 6 | PC Unit from 25/10 to 11/4 |
+| PC unit # 1 | 181 | 55 | PC Unit from 25/10 to 10/3 |
+| PC unit # 2a | 182 | 52 | PC Unit from 25/10 to 14/5 |
+| PC unit # 2b | 179 | 52 | PC Unit from 25/10 to 12/5 |
+| PC unit # 2c | 179 | 52 | PC Unit from 25/10 to 11/4 |
+| misc #1 | 165 | 48 | cleaned up a bit |
 
 
 ### PC unit optimization step 1
@@ -52,4 +53,7 @@ Note: 6 CARRY 4 are used because one extra CARRY4 is used as route through for t
 
 ### PC unit optimization step 2 a/b/c
 Offset selector manually merged into PC unit, now the main PC logic seems to be optimized, there are 3 extra LUT, one is inverting active low reset, the other two are used to generate freeze and carry in logic values. Next step would be to use active high reset.
+
+### Misc optimization step 1
+Different cleanup on RTL, several times reducing logic complexity added new LUT to final design. Still some cleanup possible to reduce a few more LUT/FF.
 
