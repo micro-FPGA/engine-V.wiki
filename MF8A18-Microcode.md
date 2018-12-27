@@ -21,8 +21,8 @@ MF8A18: MicroFPGA 8 bit engine rev A year 2018
 | BNE   | Branch if carry set |
 | BLT   |  |
 | BGE   |  |
-| STORE | RAM[r31:r30] = Rd |
-| LOAD  | Rd = RAM[R31:r30] |
+| STORE | RAM[R31:R30] = Rd |
+| LOAD  | Rd = RAM[R31:R30] |
 | IN    | Rd = input |
 | OUT   | output = Rd |
 
@@ -30,8 +30,8 @@ Emulated instructions
 
 | Instr | Emulated as |
 |-------|--|
-| Compare | SUB from temp |
-| ROL | ADD |
+| Compare | WREG=const; WREG=WREG-value |
+| ROL | Rd = Rd + Rd |
 
 ## Optimization Xilinx LUT6
 
