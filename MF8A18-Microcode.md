@@ -1,30 +1,31 @@
 MF8A18: MicroFPGA 8 bit engine rev A year 2018
 
-| Instr | Function |
-|-------|--|
-| ADD   | Rd = Rd + Rs |
-| ADC   | Rd = Rd + Rs + Carry |
-| SUB   |  |
-| SBC   |  |
-| SBCI  |  |
-| AND   |  |
-| ANDI  |  |
-| OR    |  |
-| ORI   |  |
-| XOR   |  |
-| ROR   | Rd = Rd >> 1; R[7] = Carry |
-| SHR   | Rd = Rd >> 1; R[7] = 0 |
-| JMP   | Jump (relative) |
-| SKP0  | Skip if Rd bit 0 |
-| SKP1  | Skip if Rd bit 1 |
-| BEQ   | Branch if Zero set |
-| BNE   | Branch if Zero clear |
-| BLT   |  |
-| BGE   |  |
-| STORE | RAM[R31:R30] = Rd |
-| LOAD  | Rd = RAM[R31:R30] |
-| IN    | Rd = input |
-| OUT   | output = Rd |
+| Instr | Function | RISC-V code |
+|-------|--|--|
+| ADD   | Rd = Rd + Rs | ADD rd, rd, rs|
+| ADC   | Rd = Rd + Rs + Carry | * |
+| SUB   | Rd = Rd - Rs | SUB |
+| SUBI  | Rd = Rd - imm | ADDI t0, r0, imm; SUB rd, rd, t0 |
+| SBC   | Rd = Rd - Rs * Carry | * |
+| AND   |  | ANDI rd, rd, rs |
+| ANDI  |  | ANDI rd, rd, imm |
+| OR    |  | OR rd, rd, rs |
+| ORI   |  | ORI rd, rd, imm |
+| XOR   |  | XOR rd, rd, rs |
+| ROR   | Rd = Rd >> 1; R[7] = Carry | * |
+| SHR   | Rd = Rd >> 1; R[7] = 0 | SRLI rd, rd, 1 |
+| ASR   | Rd = Rd >> 1; R[7] = R[7] | SRAI rd, rd, 1 |
+| JMP   | Jump (relative) | JAL r0, label |
+| SKP0  | Skip if Rd bit 0 | * |
+| SKP1  | Skip if Rd bit 1 | * |
+| BEQ   | Branch if Zero set | * |
+| BNE   | Branch if Zero clear | *|
+| BLT   |  | * |
+| BGE   |  | * |
+| STORE | RAM[R31:R30] = Rd | SB |
+| LOAD  | Rd = RAM[R31:R30] | LB |
+| IN    | Rd = input | |
+| OUT   | output = Rd | |
 
 Emulated instructions
 
