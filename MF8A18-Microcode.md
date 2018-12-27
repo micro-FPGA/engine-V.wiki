@@ -17,8 +17,8 @@ MF8A18: MicroFPGA 8 bit engine rev A year 2018
 | JMP   | Jump (relative) |
 | SKP0  | Skip if Rd bit 0 |
 | SKP1  | Skip if Rd bit 1 |
-| BEQ   | Branch if carry clear |
-| BNE   | Branch if carry set |
+| BEQ   | Branch if Zero set |
+| BNE   | Branch if Zero clear |
 | BLT   |  |
 | BGE   |  |
 | STORE | RAM[R31:R30] = Rd |
