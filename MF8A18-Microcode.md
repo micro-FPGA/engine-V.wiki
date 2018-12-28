@@ -15,6 +15,7 @@ MF8A18: MicroFPGA 8 bit engine rev A year 2018
 | ROR   | Rd = Rd >> 1; R[7] = Carry | * |
 | SHR   | Rd = Rd >> 1; R[7] = 0 | SRLI rd, rd, 1 |
 | ASR   | Rd = Rd >> 1; R[7] = R[7] | SRAI rd, rd, 1 |
+| SWAP  | Rd = Rd[3:0,7:4] | * |
 | JMP   | Jump (relative) | JAL r0, label |
 | SKP0  | Skip if Rd bit 0 | * |
 | SKP1  | Skip if Rd bit 1 | * |
