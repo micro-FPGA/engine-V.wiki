@@ -37,7 +37,7 @@ Emulated instructions
 ## Optimization Xilinx LUT6
 
 | Optimization step | LUT | Slice | Comment |
-|-------|--|--|--|--|
+|-------|--|--|--|
 | Initial | 187 | 52 | ? | |
 | PC unit # 1 | 181 | 55 | PC Unit from 25/10 to 10/3 |
 | PC unit # 2a | 182 | 52 | PC Unit from 25/10 to 14/5 |
